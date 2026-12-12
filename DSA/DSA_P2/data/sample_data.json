@@ -1,0 +1,68 @@
+{
+  "low_stock_threshold": 10,
+  "products": [
+    {
+      "product_id": "P101",
+      "name": "Laptop",
+      "category": "Computers",
+      "price": 55000,
+      "stock": 15,
+      "units_sold": 0
+    },
+    {
+      "product_id": "P102",
+      "name": "Keyboard",
+      "category": "Peripherals",
+      "price": 1200,
+      "stock": 40,
+      "units_sold": 0
+    },
+    {
+      "product_id": "P103",
+      "name": "Mouse",
+      "category": "Peripherals",
+      "price": 600,
+      "stock": 50,
+      "units_sold": 0
+    },
+    {
+      "product_id": "P104",
+      "name": "Monitor",
+      "category": "Displays",
+      "price": 12000,
+      "stock": 8,
+      "units_sold": 0
+    },
+    {
+      "product_id": "P105",
+      "name": "Headphones",
+      "category": "Audio",
+      "price": 2500,
+      "stock": 20,
+      "units_sold": 0
+    },
+    {
+      "product_id": "P106",
+      "name": "Printer",
+      "category": "Imaging",
+      "price": 15000,
+      "stock": 5,
+      "units_sold": 0
+    },
+    {
+      "product_id": "P107",
+      "name": "Webcam",
+      "category": "Peripherals",
+      "price": 1800,
+      "stock": 12,
+      "units_sold": 0
+    }
+  ],
+  "pending_orders": [],
+  "order_history": [],
+  "stock_movements": [],
+  "counters": {
+    "order_seq": 1000,
+    "movement_seq": 1000
+  }
+}

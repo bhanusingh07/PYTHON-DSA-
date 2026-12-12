@@ -1,0 +1,181 @@
+{
+  "doctors": [
+    {
+      "doctor_id": "D101",
+      "name": "Dr. Ananya Sharma",
+      "specialty": "General Medicine",
+      "available": true,
+      "avg_consult_minutes": 15
+    },
+    {
+      "doctor_id": "D102",
+      "name": "Dr. Vikram Rao",
+      "specialty": "Emergency & Trauma",
+      "available": true,
+      "avg_consult_minutes": 20
+    },
+    {
+      "doctor_id": "D103",
+      "name": "Dr. Meera Iyer",
+      "specialty": "Cardiology",
+      "available": true,
+      "avg_consult_minutes": 25
+    }
+  ],
+  "patients": [
+    {
+      "patient_id": "H101",
+      "name": "Rahul",
+      "age": 29,
+      "contact": "9876543210",
+      "category": "Normal",
+      "priority": 3,
+      "visit_history": [
+        {
+          "visit_id": "V1001",
+          "date": "2026-11-15",
+          "time": "10:00",
+          "doctor_id": "D101",
+          "doctor_name": "Dr. Ananya Sharma",
+          "category": "Normal",
+          "priority": 3,
+          "notes": "Routine health checkup; vitals normal."
+        }
+      ]
+    },
+    {
+      "patient_id": "H102",
+      "name": "Priya",
+      "age": 34,
+      "contact": "9876543211",
+      "category": "Emergency",
+      "priority": 1,
+      "visit_history": [
+        {
+          "visit_id": "V1002",
+          "date": "2026-10-20",
+          "time": "14:30",
+          "doctor_id": "D102",
+          "doctor_name": "Dr. Vikram Rao",
+          "category": "Urgent",
+          "priority": 2,
+          "notes": "Follow-up consultation for respiratory allergy."
+        }
+      ]
+    },
+    {
+      "patient_id": "H103",
+      "name": "Amit",
+      "age": 42,
+      "contact": "9876543212",
+      "category": "Normal",
+      "priority": 3,
+      "visit_history": []
+    },
+    {
+      "patient_id": "H104",
+      "name": "Neha",
+      "age": 51,
+      "contact": "9876543213",
+      "category": "Critical",
+      "priority": 0,
+      "visit_history": [
+        {
+          "visit_id": "V1003",
+          "date": "2026-11-02",
+          "time": "09:15",
+          "doctor_id": "D103",
+          "doctor_name": "Dr. Meera Iyer",
+          "category": "Urgent",
+          "priority": 2,
+          "notes": "Cardiac evaluation and ECG review."
+        }
+      ]
+    },
+    {
+      "patient_id": "H105",
+      "name": "Karan",
+      "age": 26,
+      "contact": "9876543214",
+      "category": "Emergency",
+      "priority": 1,
+      "visit_history": []
+    }
+  ],
+  "appointments": [
+    {
+      "appointment_id": "A1001",
+      "patient_id": "H101",
+      "doctor_id": "D101",
+      "date": "2026-12-02",
+      "time": "09:30",
+      "reason": "Seasonal fever consultation",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": "A1002",
+      "patient_id": "H103",
+      "doctor_id": "D101",
+      "date": "2026-12-02",
+      "time": "10:15",
+      "reason": "Annual blood pressure review",
+      "status": "Scheduled"
+    },
+    {
+      "appointment_id": "A1003",
+      "patient_id": "H101",
+      "doctor_id": "D103",
+      "date": "2026-12-03",
+      "time": "11:00",
+      "reason": "Preventive cardiac screening",
+      "status": "Scheduled"
+    }
+  ],
+  "normal_queue": [
+    {
+      "patient_id": "H101",
+      "appointment_id": "A1001",
+      "doctor_id": "D101",
+      "reason": "Seasonal fever consultation",
+      "enqueued_at": "2026-12-02 09:00"
+    },
+    {
+      "patient_id": "H103",
+      "appointment_id": "A1002",
+      "doctor_id": "D101",
+      "reason": "Annual blood pressure review",
+      "enqueued_at": "2026-12-02 09:10"
+    }
+  ],
+  "emergency_queue": [
+    {
+      "patient_id": "H102",
+      "priority": 1,
+      "arrival_seq": 1,
+      "symptoms": "High fever and acute dizziness",
+      "doctor_id": "D102",
+      "registered_at": "2026-12-02 09:05"
+    },
+    {
+      "patient_id": "H104",
+      "priority": 0,
+      "arrival_seq": 2,
+      "symptoms": "Severe chest pain and shortness of breath",
+      "doctor_id": "D103",
+      "registered_at": "2026-12-02 09:08"
+    },
+    {
+      "patient_id": "H105",
+      "priority": 1,
+      "arrival_seq": 3,
+      "symptoms": "Suspected fracture from road fall",
+      "doctor_id": "D102",
+      "registered_at": "2026-12-02 09:12"
+    }
+  ],
+  "counters": {
+    "arrival_seq": 3,
+    "appointment_seq": 1003,
+    "visit_seq": 1003
+  }
+}
